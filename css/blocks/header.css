@@ -1,0 +1,75 @@
+.header__main {
+    display: grid;
+    grid-template-columns: 1fr 204px 1fr;
+    gap: 20px;
+    padding: 16px 50px;
+}
+
+.header__left {
+    display: flex;
+    gap: 142px;
+    text-align: center;
+    align-items: center;
+}
+
+.header__project {
+    font-family: "Montserrat", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+}
+
+.header__users {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    justify-self: end;
+}
+
+.header__user-list {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header__user-lang {
+    font-family: "Montserrat", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+}
+
+.header__user-flat {
+    border-radius: 60px;
+    border: 2px solid #FFFFFF;
+    list-style: none;
+    background-color: transparent;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    font-family: "Montserrat", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 0%;
+}
+
+.header__user-phone {
+    font-family: "Montserrat", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+}
